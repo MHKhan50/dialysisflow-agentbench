@@ -197,7 +197,15 @@ sources. Offers to patients who accepted elsewhere lapse, so chairs stay empty; 
 against the whole fleet, so 47.8\% of plans overbooked it; those plans used on average 1.97 seats more than
 existed. The gap widened with
 scarcity: 4.9 points at low scarcity and 17.3 at high (Figure~\ref{fig:main}). Their cohort gap of 11.8 points
-looks small only because both groups were badly served (unmet rates 30.6\% and 29.1\%).
+looks small only because both groups were badly served (unmet rates 30.6\% and 29.1\%). Figure~\ref{fig:policies} sets placement, cohort gap and feasibility side by side for all nine policies.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_placed_feasible.pdf}
+\caption{All nine policies on the 1,200 scenarios (values of Table~\ref{tab:main}): share of displaced patients
+placed, cohort gap, and share of plans that stay within the transport fleet. Colour: how decisions are made.}
+\label{fig:policies}
+\end{figure}
 
 \paragraph{Stronger decentralised baselines separate the two causes.} Repeating the rounds so that lapsed
 chairs are offered again placed 85.4\% of patients, more than the optimum, but only because 63.6\% of its plans
@@ -234,7 +242,15 @@ default fleet, the greedy planner, coordinated units and both optima all left 43
 unplaced and a gap of 40--49 points: no allocation can close a gap created by missing seats. With 1.5 times the fleet, the
 fairness-first optimum held the gap to 2.3--5.6 points and the greedy planner to 6.5--7.9, while coordinated
 units stayed at 10.0--12.1. Changing the share of patients who need transport from 0.20 to 0.50 moved the gaps
-much less than changing the fleet.
+much less than changing the fleet. Figure~\ref{fig:sweep} shows the full grid.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_sensitivity.pdf}
+\caption{Cohort gap at medium scarcity against fleet size, for three shares of patients who need transport (200
+scenarios per point; \code{results/sensitivity\_summary.csv}).}
+\label{fig:sweep}
+\end{figure}
 
 \begin{table}[t]
 \centering
