@@ -278,7 +278,9 @@ is patients placed, caused by lapsed offers and collisions on a shared resource.
 but not the second, fixed quotas avoid collisions by stranding seats, and a commit-time gate prevents infeasible
 plans without restoring placements. Only coordination through a shared ledger fixes both. When a central
 planner decides greedily, the number placed is close to optimal, but who goes unplaced depends on the order
-rule, and an apparently sensible rule (most constrained first) can shift the burden onto a different group.
+rule, and an apparently sensible rule (most constrained first) can shift the burden onto a different group. In both cases the remedy sits in shared state and explicit rules rather than in each decision-maker's
+judgement, which matches what we found for small language-model agents in rule-bound triage, where applying the
+written policy in code removed every wrong decision~\citep{hussain2026triage}.
 An explicit fairness objective fixed this at no cost in these scenarios, in line with the observation that
 the price of fairness is often small \citep{bertsimas2011price}.
 
