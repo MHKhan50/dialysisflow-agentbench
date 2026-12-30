@@ -105,6 +105,10 @@ python3 run_benchmark.py            # 1,200 scenarios plus the sensitivity sweep
 
 Dialysis scheduling has been studied with exact optimisation, for example patient and technician scheduling (Farhadi, Ansari and Jara-Moroni, *Health Care Management Science*, 2023, doi:10.1007/s10729-023-09642-7) and branch-and-price appointment scheduling (Reihaneh, Ansari and Farhadi, *European Journal of Operational Research*, 2023, doi:10.1016/j.ejor.2023.01.024). Exact equitable re-placement of dialysis patients after a disruption has been studied by Liu and Mostafavi (*Healthcare Analytics*, 2023, doi:10.1016/j.health.2023.100268). This benchmark asks what is lost when receiving units decide separately instead of following one plan, and how a central planner's order rule decides who is left without a place.
 
+## Datasets, models and demos
+
+- Scenarios (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/dialysisflow-dialysis-unit-closure-scenarios>
+
 ## Citation and licence
 
 ```bibtex
